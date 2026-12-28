@@ -1,0 +1,46 @@
+:root {
+  --color-primary: #F9652F;
+  --color-yellow: #F5B614;
+  --color-white: #FFFFFF;
+  --color-white-90: #E5E5E5;
+  --color-white-80: #F8F8F8;
+  --color-black: #000000;
+  --color-black-80: #121212;
+  --color-black-60: #1C1C1C;
+  --color-black-50: #767676;
+
+  --font-sans: "General Sans", "Avenir Next", "Nunito Sans", sans-serif;
+  --font-script: "Covered By Your Grace", cursive;
+
+  --text-heading-1: 65px;
+  --text-heading-2: 64px;
+  --text-heading-3: 48px;
+  --text-heading-4: 40px;
+  --text-heading-5: 31px;
+  --text-body-1: 20px;
+  --text-body-2: 16px;
+  --text-body-3: 14px;
+  --text-script: 32px;
+
+  --leading-heading-1: 65px;
+  --leading-heading-2: 64px;
+  --leading-heading-3: 52px;
+  --leading-heading-4: 44px;
+  --leading-heading-5: 36px;
+  --leading-body-1: 24px;
+  --leading-body-2: 22px;
+  --leading-body-3: 20px;
+  --leading-script: 32px;
+
+  --tracking-heading-1: -2.6px;
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+  --space-7: 96px;
+
+  --content-max: 1120px;
+}
