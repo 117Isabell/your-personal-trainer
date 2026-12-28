@@ -35,7 +35,7 @@ Add `wrangler.jsonc` at the repo root:
 
 Do not set `main`. An unmatched path, including a refreshed `/contact`, then serves `index.html` with a success status.
 
-Add `wrangler` as a dev dependency and a `deploy` script that runs `wrangler deploy`. Workers Builds uses the Wrangler version from `package.json`.
+Add Wrangler 4 as a dev dependency and a `deploy` script that runs `wrangler deploy`. Workers Builds uses that version. Wrangler 3 rejects the preview command Cloudflare runs for pull requests. Include an empty `previews` block so that command can create a preview without copying the asset settings.
 
 Do not set Wrangler's own `build.command`. Workers Builds ignores that field, and a second build command would compile the site twice.
 
@@ -56,7 +56,7 @@ Non-production branches, including pull requests, use the preview command and st
 
 ### Node version
 
-Vite 5 runs on Node 18 and Node 20. The local machine has Node 18. If the Workers Builds image cannot run the build, set its Node version to 20. Do not change the app stack for the deploy.
+Vite 5 runs on Node 18 and Node 20. The local machine has Node 18, so Wrangler 4 cannot run there. Workers Builds uses Node 24, which satisfies Wrangler 4. Do not change the app stack for the deploy.
 
 ## Risks / Trade-offs
 
